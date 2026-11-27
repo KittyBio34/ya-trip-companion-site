@@ -7,6 +7,10 @@
 <meta name="description" content="Privacy and support for Yaamava Casino Trip Companion, an independent trip planner for Southern California resorts. Everything stays on your phone.">
 <meta property="og:title" content="Yaamava Casino Trip Companion">
 <meta property="og:description" content="Privacy and support for Yaamava Casino Trip Companion, an independent resort trip planner. Everything stays on your phone.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://kittybio34.github.io/ya-trip-companion-site/icon.png">
 <meta name="theme-color" content="#1F5E3B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,11 +50,8 @@
   }
   header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
   .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--deep); font-weight: 600; font-size: 15px; }
-  .mark {
-    width: 32px; height: 32px; border-radius: 9px;
-    background: linear-gradient(135deg, var(--lime), var(--leaf));
-    display: grid; place-items: center;
-  }
+  .mark { width: 32px; height: 32px; border-radius: 8px; display: block; }
+  .app-icon { width: 112px; height: 112px; border-radius: 25px; display: block; margin: 0 0 28px; box-shadow: 0 10px 30px rgba(31, 94, 59, 0.18), 0 0 0 1px rgba(31, 94, 59, 0.08); }
   nav { display: flex; gap: 22px; }
   nav a { color: var(--ink-soft); text-decoration: none; font-size: 14px; font-weight: 500; }
   nav a:hover { color: var(--deep); }
@@ -116,9 +117,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21V11M12 11C12 7 8 5 4 6c2 1 4 3 8 5Zm0 0c0-4 4-6 8-5-2 1-4 3-8 5Zm0 0c-2-3-1-7 2-8-1 2-1 5-2 8Z" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
+      <img class="mark" src="icon.png" alt="" width="32" height="32">
       Yaamava Casino Trip Companion
     </a>
     <nav>
@@ -131,6 +130,7 @@
 
 <main>
   <div class="hero wrap">
+    <img class="app-icon" src="icon.png" alt="Yaamava Casino Trip Companion app icon" width="112" height="112">
     <p class="kicker">iPhone &amp; iPad · iOS 17+</p>
     <h1>Plan resort trips.<br>Keep it all on your phone.</h1>
     <p class="lead">An independent trip companion for Southern California resorts: compare them, plan a road trip, keep a visit journal and carry your cards. No account, no tracking.</p>
